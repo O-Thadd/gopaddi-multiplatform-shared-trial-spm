@@ -2,17 +2,17 @@
 import PackageDescription
 
 let package = Package(
-   name: "Shared",
+   name: "GopodKmpSharedKit",
    platforms: [
      .iOS(.v14),
    ],
    products: [
-      .library(name: "Shared", targets: ["Shared"])
+      .library(name: "GopodKmpSharedKit", targets: ["GopodKmpSharedKit"])
    ],
    targets: [
       .binaryTarget(
-         name: "Shared",
-         url: "https://github.com/O-Thadd/gopaddi-multiplatform-shared-trial/releases/download/vc-1/sharedKit.xcframework.zip",
-         checksum:"544f210f38ab6325645e266bb5c1757d0a383680d06af6c8f86272bbddf0ffa7")
+         name: "GopodKmpSharedKit",
+         url:"https://github.com/O-Thadd/gopaddi-multiplatform-shared-trial/releases/download/vc-2/GopodKmpSharedKit.xcframework.zip",
+         checksum:"b9e9731558033470c25e146e917da4dd7cbf2c7f7aad112cda90a8aa962b984f")
    ]
 )
